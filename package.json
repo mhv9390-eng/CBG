@@ -1,0 +1,10 @@
+{
+  "name": "cbg-portal",
+  "version": "1.0.0",
+  "description": "Browser gaming portal powered by GameMonetize feed",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

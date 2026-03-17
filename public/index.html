@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CBG - Browser Game Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Play instantly</p>
+        <h1>CBG Browser Game Hub</h1>
+        <p class="subtitle">
+          Discover and play web games curated from GameMonetize.
+        </p>
+      </div>
+      <form id="filters" class="filters" autocomplete="off">
+        <input id="search" type="search" placeholder="Search games..." />
+        <select id="categoryFilter">
+          <option value="all">All categories</option>
+        </select>
+      </form>
+    </header>
+
+    <main>
+      <section id="status" class="status">Loading games...</section>
+      <section id="gamesGrid" class="games-grid" aria-live="polite"></section>
+      <div class="pagination">
+        <button id="prevBtn" disabled>Previous</button>
+        <span id="pageLabel">Page 1</span>
+        <button id="nextBtn">Next</button>
+      </div>
+    </main>
+
+    <dialog id="playerModal" class="player-modal">
+      <div class="player-header">
+        <h2 id="modalTitle">Game</h2>
+        <button id="closeModal" aria-label="Close player">✕</button>
+      </div>
+      <iframe id="gameFrame" title="Game Player" loading="lazy"></iframe>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>

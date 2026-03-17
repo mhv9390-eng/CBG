@@ -1,0 +1,146 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f1221;
+  --card: #171b2f;
+  --accent: #5f7cff;
+  --text: #eef2ff;
+  --muted: #aeb8dc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, #11162b 0%, #0d1020 100%);
+  color: var(--text);
+}
+
+.site-header {
+  padding: 2rem clamp(1rem, 3vw, 3rem);
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.eyebrow {
+  color: #8ca1ff;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+h1 {
+  margin: 0.3rem 0;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 0;
+}
+
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.filters input,
+.filters select,
+.pagination button,
+#closeModal {
+  border: 1px solid #30385f;
+  background: #1c2340;
+  color: var(--text);
+  border-radius: 0.6rem;
+  padding: 0.6rem 0.8rem;
+}
+
+main {
+  padding: 0 clamp(1rem, 3vw, 3rem) 2rem;
+}
+
+.status {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.game-card {
+  background: var(--card);
+  border: 1px solid #283056;
+  border-radius: 1rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.game-card img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.game-info {
+  padding: 0.8rem;
+}
+
+.game-info h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.game-meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+}
+
+.play-btn {
+  width: 100%;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 0.6rem;
+  padding: 0.6rem;
+  cursor: pointer;
+}
+
+.pagination {
+  margin-top: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+.player-modal {
+  width: min(1000px, 95vw);
+  border: 1px solid #34407a;
+  border-radius: 0.8rem;
+  background: #121830;
+  color: var(--text);
+  padding: 0.8rem;
+}
+
+.player-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+#gameFrame {
+  width: 100%;
+  height: min(72vh, 700px);
+  border: none;
+  border-radius: 0.5rem;
+  background: #0a0d1d;
+}
